@@ -1,7 +1,5 @@
 import React from 'react';
-import { Heart, Sparkles, Coffee } from 'lucide-react';
 import { RESTAURANT_CONFIG } from '../data/restaurantConfig';
-import { IMAGE_ASSETS } from '../assets/images';
 
 export const About: React.FC = () => {
   const { story } = RESTAURANT_CONFIG;
@@ -15,8 +13,8 @@ export const About: React.FC = () => {
           <div className="lg:col-span-5 order-2 lg:order-1 relative">
             <div className="relative rounded-2xl overflow-hidden shadow-xl border-4 border-white bg-[#20201C]">
               <img
-                src={IMAGE_ASSETS.dosa}
-                alt="Chefs working with passion in the kitchen"
+                src="/images/swathi-about.png"
+                alt="Swathi Tiffins and Fast Food breakfast stall"
                 className="w-full h-[400px] sm:h-[460px] object-cover"
                 loading="lazy"
                 referrerPolicy="no-referrer"
